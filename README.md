@@ -82,7 +82,7 @@ npm run build
 | `/success` | Order Confirmation |
 
 ## 🎓 Final Project — SportZone
-Built by: [Your Name]
+Built by: Zeyad Emad
 School: WE School for Applied Technology
 Year: 2025-2026
 # sportzone
