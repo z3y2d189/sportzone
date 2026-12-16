@@ -17,7 +17,7 @@ import NotFound from './pages/NotFound'
 export default function App() {
   return (
     <AppProvider>
-      <BrowserRouter>
+      <BrowserRouter basename="/sportzone">
         <Navbar />
         <Routes>
           <Route path="/"            element={<Home />} />
